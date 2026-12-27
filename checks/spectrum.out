@@ -1,0 +1,28 @@
+seed none, deterministic. Python 3.12.3 NumPy 1.26.4 SciPy 1.11.4
+signed triangle [(0, 1, 1.125), (1, 2, -0.75), (2, 0, 0.9375)] t 0.000244140625 f [0.75, -0.5, 1.25] beta 7.5 time 0.731 phase step 0.0002
+Finite-section diagnostics outside the mirror-lattice hopping and geometry.
+omega=1 K=1 dim=512 sigma=0.4919433594
+  bare residual=1.110e-16 extra projection error=1.353e-01
+  E0=-8.4836697942e-08 gap_odd=0.499830881508 gap_even=0.999830881508 neutral_spin_mismatch=1.110e-15
+  gauge, generator J, generator T, FD J, FD T, unitarity max errors 0.000e+00 0.000e+00 0.000e+00 3.008e-13 1.933e-13 9.992e-16
+  <T>=3.97514472994e-08 L=5.39494105576e-08 sine_error=2.051e-22
+  eta=0.0375 R=3.69350998154e-08 D=2.81634748403e-09 resolvent_error=2.382e-22 Ward_error=2.664e-22
+  eta=0.4 R=3.40060097167e-08 D=5.74543758264e-09 resolvent_error=3.176e-22 Ward_error=2.721e-21
+  eta=3 R=8.91115790008e-09 D=3.08402893993e-08 resolvent_error=5.129e-23 Ward_error=1.916e-20
+omega=1 K=2 dim=1728 sigma=0.4919433594
+  bare residual=1.943e-16 extra projection error=1.458e-01
+  E0=-1.08783356362e-07 gap_odd=0.499830888739 gap_even=0.999830888739 neutral_spin_mismatch=8.882e-16
+  gauge, generator J, generator T, FD J, FD T, unitarity max errors 0.000e+00 0.000e+00 0.000e+00 3.008e-13 2.120e-13 2.665e-15
+  <T>=4.99608543633e-08 L=6.89631855842e-08 sine_error=9.000e-22
+  eta=0.0375 R=4.71430945406e-08 D=2.8177598227e-09 resolvent_error=6.353e-22 Ward_error=1.533e-21
+  eta=0.4 R=4.40654400951e-08 D=5.89541426822e-09 resolvent_error=5.095e-22 Ward_error=3.922e-21
+  eta=3 R=1.46528981444e-08 D=3.53079562189e-08 resolvent_error=1.869e-22 Ward_error=1.620e-20
+omega=1024 K=1 dim=512 sigma=0.4919433594
+  bare residual=1.110e-16 extra projection error=1.948e-03
+  E0=-4.43772248954e-07 gap_odd=0.499541088414 gap_even=0.999541088414 neutral_spin_mismatch=3.575e-12
+  gauge, generator J, generator T, FD J, FD T, unitarity max errors 0.000e+00 0.000e+00 0.000e+00 8.170e-13 1.419e-12 1.116e-12
+  <T>=1.30868208862e-07 L=7.4488337762e-08 sine_error=6.325e-19
+  eta=0.0375 R=1.11085274034e-07 D=1.97829348242e-08 resolvent_error=6.942e-19 Ward_error=3.090e-18
+  eta=0.4 R=9.58939222061e-08 D=3.49742866524e-08 resolvent_error=6.382e-19 Ward_error=3.150e-18
+  eta=3 R=1.1123891265e-08 D=1.19744317593e-07 resolvent_error=9.293e-20 Ward_error=3.413e-18
+PASS

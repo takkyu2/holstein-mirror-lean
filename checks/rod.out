@@ -1,0 +1,26 @@
+seed none, Python 3.12.3 NumPy 1.26.4 j=0, integer lag radius 3 direct lag radius 1
+n=2 R=   1 W=         1 max |B00-1|=1.5 max other=1
+  direct L=14 Poisson max residual=3.331e-16 energy/(4 R^5 V)=0.17911876
+n=2 R=   2 W=         8 max |B00-1|=1.375 max other=0.375
+  direct L=34 Poisson max residual=7.105e-15 energy/(4 R^5 V)=0.23543846
+n=2 R=   3 W=        32 max |B00-1|=1.25 max other=0.19791667
+  direct L=90 Poisson max residual=2.842e-14 energy/(4 R^5 V)=0.29800574
+n=2 R=   4 W=        64 max |B00-1|=0.94042969 max other=0.171875
+n=2 R=   8 W=       512 max |B00-1|=0.47186279 max other=0.083984375
+n=2 R=  16 W=      4096 max |B00-1|=0.23493576 max other=0.041748047
+n=2 R=  64 W=    262144 max |B00-1|=0.058604524 max other=0.010417938
+n=2 R= 256 W=  16777216 max |B00-1|=0.014648614 max other=0.0026041865
+n=2 R=1024 W=1073741824 max |B00-1|=0.0036621122 max other=0.00065104198
+n=3 R=   1 W=         1 max |B00-1|=1.5 max other=1
+  direct L=14 Poisson max residual=5.551e-16 energy/(4 R^5 V)=0.10479645
+n=3 R=   2 W=         8 max |B00-1|=1.375 max other=0.375
+  direct L=34 Poisson max residual=8.438e-15 energy/(4 R^5 V)=0.17433219
+n=3 R=   3 W=        32 max |B00-1|=1.25 max other=0.19791667
+  direct L=90 Poisson max residual=4.441e-14 energy/(4 R^5 V)=0.25501543
+n=3 R=   4 W=        64 max |B00-1|=0.94322205 max other=0.171875
+n=3 R=   8 W=       512 max |B00-1|=0.47495735 max other=0.083984375
+n=3 R=  16 W=      4096 max |B00-1|=0.23549611 max other=0.041748047
+n=3 R=  64 W=    262144 max |B00-1|=0.058615297 max other=0.010417938
+n=3 R= 256 W=  16777216 max |B00-1|=0.01464879 max other=0.0026041865
+n=3 R=1024 W=1073741824 max |B00-1|=0.0036621149 max other=0.00065104198
+PASS

@@ -1,0 +1,14 @@
+seed none, Python 3.12.3 xi=1e-16 t=1e-50, pivots for channel before t/sqrt(m)
+n=3 m=3 gamma=31/10 L=6 row/t=12.42536493634351827248444 smallest pivot=1.50000000E-16 {'flux': 648, 'translation/gauge': 1944, 'cycle': 108}
+n=3 m=3 gamma=31/10 L=10 row/t=12.42536493634351827248444 smallest pivot=1.50000000E-16 {'flux': 3000, 'translation/gauge': 9000, 'cycle': 300}
+n=3 m=3 gamma=31/10 L=14 row/t=12.42536493634351827248444 smallest pivot=1.50000000E-16 {'flux': 8232, 'translation/gauge': 24696, 'cycle': 588}
+n=2 m=4 gamma=4 L=6 row/t=11.00000000000000020000000 smallest pivot=1.33333333E-16 {'flux': 36, 'translation/gauge': 144, 'cycle': 12}
+n=2 m=4 gamma=4 L=10 row/t=11.00000000000000020000000 smallest pivot=1.33333333E-16 {'flux': 100, 'translation/gauge': 400, 'cycle': 20}
+n=2 m=4 gamma=4 L=14 row/t=11.00000000000000020000000 smallest pivot=1.33333333E-16 {'flux': 196, 'translation/gauge': 784, 'cycle': 28}
+n=3 m=32 gamma=6 L=6 row/t=47.36451925561308030214426 smallest pivot=1.03225806E-16 {'flux': 648, 'translation/gauge': 1944, 'cycle': 108}
+n=3 m=32 gamma=6 L=10 row/t=47.36451925561308030214426 smallest pivot=1.03225806E-16 {'flux': 3000, 'translation/gauge': 9000, 'cycle': 300}
+n=3 m=32 gamma=6 L=14 row/t=47.36451925561308030214426 smallest pivot=1.03225806E-16 {'flux': 8232, 'translation/gauge': 24696, 'cycle': 588}
+n=2 m=32 gamma=4 L=6 row/t=33.58757210636100747975079 smallest pivot=1.03225806E-16 {'flux': 36, 'translation/gauge': 144, 'cycle': 12}
+n=2 m=32 gamma=4 L=10 row/t=33.58757210636100747975079 smallest pivot=1.03225806E-16 {'flux': 100, 'translation/gauge': 400, 'cycle': 20}
+n=2 m=32 gamma=4 L=14 row/t=33.58757210636100747975079 smallest pivot=1.03225806E-16 {'flux': 196, 'translation/gauge': 784, 'cycle': 28}
+PASS

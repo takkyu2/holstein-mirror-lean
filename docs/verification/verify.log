@@ -1,0 +1,148 @@
+Sun Dec 27 07:11:36 UTC 2026
+git_project_tree 08c6e3cd82fa8984665292ca9b6a00da45c7a243
+checked_out_source_files_sha256 bfdb8c2c326124e7ec54202a54da24a8ed80512521ed38cf27970b62592e0353
+Palomar source + metadata + config OK  files=598 bytes=2154371/524288000
+Lean modules=571 lines=48005 max_lines=556/10000  Challenge lines=556/1000 bytes=27419/102400
+Proof closure modules=569 named_declarations=4774 public_theorems=3493 sorry=0 native_decide=0  independent Challenge problem slots=1
+build inputs sha256 d5f1e3275e8da671aa4c1f40ed1d36c8258699c5e023bbe6cfec558d2b517685
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+con-ron release v4.37.0-rc2 sha256 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Palomar preflight files sha256 613fed9eecc0e261922daf5a6b7dd7d9f20e5e66e4bf8dbfe765a3d10c8b733f
+dependency Cli 50810f72af7618bee62fe9800dc26e806c188703
+dependency LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+dependency Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+dependency aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+dependency batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+dependency importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+dependency mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+dependency plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+dependency proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+{"dependencies": [{"provenance": "allowlisted", "repository": "leanprover-community/mathlib4"}], "source_count": 13, "trust_level": "high", "untrusted_sources": []}
+PASS  challenge imports against the local release tag and pinned manifest closure
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842  pinned packages=9 imports=62
+workers=4 LEAN_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONHASHSEED=0
+Isolated challenge module PalomarCanonical9e5812fc8457c3e9c284f52a.Challenge
+Fresh output directory verify-dfkfkr9b
+compiled 10/572  elapsed_s=4.2
+compiled 20/572  elapsed_s=8.3
+compiled 30/572  elapsed_s=11.9
+compiled 40/572  elapsed_s=15.3
+compiled 50/572  elapsed_s=19.1
+compiled 60/572  elapsed_s=22.4
+compiled 70/572  elapsed_s=25.2
+compiled 80/572  elapsed_s=28.6
+compiled 90/572  elapsed_s=32.4
+compiled 100/572  elapsed_s=36.0
+compiled 110/572  elapsed_s=39.3
+compiled 120/572  elapsed_s=42.3
+compiled 130/572  elapsed_s=46.0
+compiled 140/572  elapsed_s=49.4
+compiled 150/572  elapsed_s=53.0
+compiled 160/572  elapsed_s=55.9
+sample build_and_audit t=60s rss_sum_KiB=4914800 processes=6 lean=4 load1=4.14
+compiled 170/572  elapsed_s=59.5
+compiled 180/572  elapsed_s=62.2
+compiled 190/572  elapsed_s=65.7
+compiled 200/572  elapsed_s=69.2
+compiled 210/572  elapsed_s=72.6
+compiled 220/572  elapsed_s=75.9
+compiled 230/572  elapsed_s=79.2
+compiled 240/572  elapsed_s=83.0
+compiled 250/572  elapsed_s=86.5
+compiled 260/572  elapsed_s=90.2
+compiled 270/572  elapsed_s=93.2
+compiled 280/572  elapsed_s=96.9
+compiled 290/572  elapsed_s=100.8
+compiled 300/572  elapsed_s=104.4
+compiled 310/572  elapsed_s=108.3
+compiled 320/572  elapsed_s=111.7
+compiled 330/572  elapsed_s=115.2
+sample build_and_audit t=120s rss_sum_KiB=6804564 processes=6 lean=4 load1=5.09
+compiled 340/572  elapsed_s=119.2
+compiled 350/572  elapsed_s=122.8
+compiled 360/572  elapsed_s=128.5
+compiled 370/572  elapsed_s=132.2
+compiled 380/572  elapsed_s=136.0
+compiled 390/572  elapsed_s=139.3
+compiled 400/572  elapsed_s=143.0
+compiled 410/572  elapsed_s=146.1
+compiled 420/572  elapsed_s=149.6
+compiled 430/572  elapsed_s=152.8
+compiled 440/572  elapsed_s=156.6
+compiled 450/572  elapsed_s=159.3
+compiled 460/572  elapsed_s=163.1
+compiled 470/572  elapsed_s=166.5
+compiled 480/572  elapsed_s=169.8
+compiled 490/572  elapsed_s=173.0
+compiled 500/572  elapsed_s=176.4
+sample build_and_audit t=180s rss_sum_KiB=7090600 processes=6 lean=4 load1=5.41
+compiled 510/572  elapsed_s=179.4
+compiled 520/572  elapsed_s=184.1
+compiled 530/572  elapsed_s=188.0
+compiled 540/572  elapsed_s=196.3
+compiled 550/572  elapsed_s=202.8
+compiled 560/572  elapsed_s=214.2
+compiled 570/572  elapsed_s=224.4
+compiled 572/572  elapsed_s=227.2
+build max_process_rss_KiB=1908032  workers_times_max_KiB=7632128
+'HHM.Axis.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.Test.H12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.Test.fast_H12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.Full.H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.Full.H2_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.Full.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.Full.generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.Full.Tower.Oscillation.der' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.Full.Tower.Oscillation.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.Ground.Joint.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.RT.Dynamics.H33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.RT.Rod.fixed_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.RT.Samples.H3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.Strand.G1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HHM.Strand.Cut.attain_crystal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.oscillators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.gibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.full_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.warm_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.warm_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.cold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.unit_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.unit_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror.mirror_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  #print axioms checked on 4774 named declarations
+isolated artifacts sha256 eae5056c6666e679d8c5b1fbcbf068b5843fb23d7deb04e171bb7fb4372befe8
+build_and_audit elapsed_s=228.84 user_s=661.39 system_s=127.25 max_process_rss_KiB=1908032 exit=0
+build_and_audit samples=229 sampled_peak_rss_sum_KiB=7278092 peak_processes=6 peak_threads=27 peak_lean=4 min_host_available_KiB=124111764
+Isolated comparison directory compare.8RQnuyPc
+Build hashes match  export targets=34  con-ron sha256=ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Exporting PalomarCanonical9e5812fc8457c3e9c284f52a.Challenge
+export Challenge elapsed_s=6.75 max_process_rss_KiB=3418040 exit=0
+185274092 Challenge.ndjson
+72a0af31ef5081272c1492c4f6ee25baed5cdde295424c234c541d3854006e79  Challenge.ndjson
+Exporting Solution
+export Solution elapsed_s=19.44 max_process_rss_KiB=3926936 exit=0
+542059017 Solution.ndjson
+9a8ff3e7a8b71a7a4fad0477668bc4d3fbc345cf12d538589d39c48f9ecb58ff  Solution.ndjson
+Comparing declarations, running con-ron --jobs=2 --verified and Lean default
+Running con-ron kernel on solution
+con-ron: accepted 62532 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+sample export_and_compare t=60s rss_sum_KiB=327444 processes=8 lean=0 load1=3.53
+sample export_and_compare t=120s rss_sum_KiB=934888 processes=8 lean=0 load1=3.62
+Lean default kernel accepts the solution
+Your solution is okay!
+comparator elapsed_s=123.99 max_process_rss_KiB=1067208 exit=0
+Challenge.ndjson: OK
+Solution.ndjson: OK
+PASS  unchanged exports and verification inputs, both kernels accepted
+export_and_compare elapsed_s=151.88 user_s=44.85 system_s=1.34 max_process_rss_KiB=3926936 exit=0
+export_and_compare samples=152 sampled_peak_rss_sum_KiB=3933756 peak_processes=8 peak_threads=14 peak_lean=0 min_host_available_KiB=123490864
+PASS  source checks, fresh build, axiom audit and both kernel checks
+total elapsed_s=380.75 user_s=706.70 system_s=128.77 max_process_rss_KiB=3926936 exit=0
+Sun Dec 27 07:17:57 UTC 2026

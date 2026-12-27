@@ -1,0 +1,253 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Superconducting Order and Superfluid Stiffness in Half-Filled Finite-Frequency Hubbard–Holstein Models",
+    "description": "We prove physical electronic pair off-diagonal long-range order, positive superfluid stiffness, and uniform single-electron and spin gaps from a single microscopic half-filled Hubbard–Holstein Hamiltonian with repulsive on-site interaction U = 1, chemical potential μ = 0, and one untruncated finite-frequency quantum harmonic oscillator per spinful electron site (g² = ω, r = g/ω). On periodic n-dimensional hypercubic cell lattices Λ = (ℤ/Lℤ)ⁿ of period L = 2(d + 1) = 4k + 2 (even d ≥ 2, k ≥ 1) with m electron sites per cell, intracell complete-graph hopping pₓ t √(γ/m) (pₓ = (-1)^{∑ xᵢ}), and intercell π-flux hopping sⱼ(x) (1 + ξ δ_{ab}) t / √m (sⱼ(x) = (-1)^{∑_{i<j} xᵢ}, 0 < ξ ≤ 10⁻¹⁶, 0 < t ≤ 10⁻⁵⁰), we work in the full electron–phonon Fock space obtained by removing the displaced number-basis cutoff K → ∞ at fixed box, inverse temperature β > 0, Peierls bond field A, and real time s. Writing C₋ = transfer ω r and C₊ = backtrack ω r for the exact untruncated two-oscillator virtual pair-transfer and backtracking amplitudes (with Δ = C₊/C₋ > 1 and energy scale J = C₋ t²), we verify the exact original-basis atomic eigenvalue equation, canonical anticommutation relations, π-flux reflection geometry, full-space heat semigroup, strongly continuous unitary real-time group, zero mean total charge (exact half filling), and Peierls current/stress normalization across four fixed crystal families: two high-frequency models at (ω, g, r) = (1024, 32, 1/32) (C₋ > 0.996, Δ < 1.01) with (n, m, γ) = (3, 3, 31/10) and (2, 4, 4), and two unit-frequency models at (ω, g, r) = (1, 1, 1) (C₋ = e⁻²(1 - e⁻²)/2, C₊ = (1 - e⁻²)/2, Δ = e² < 8) with (n, m, γ) = (3, 32, 6) and (2, 32, 4). Three physical pillars are established in the single target theorem Mirror.mirror_lattice: (1) Positive temperature in 3D (Warm): for both cubic models at every fixed β with βJ ≥ 100 and every allowed period L = 4k + 2, the full-Fock expectation of the uniform physical electronic pair density P†P (with P = (m L³)⁻¹ ∑_{x,a} c_{xa↓} c_{xa↑}) is at least 0.0038 for (m, ω) = (3, 1024) and at least 0.00003 for (m, ω) = (32, 1); moreover, whenever β ≤ L, both the normalized winding stiffness L⁻¹ ∂²F(s A_seam)/∂s²|_{s=0} and every static transverse-profile curvature ∂²F(s A_f)/∂s²|_{s=0} / ∑ₓ f(x)² (for any nonzero profile f constant along axis a, with electron phase equal to half the pair phase) are at least 10⁻³⁴ m J. (2) Zero-temperature joint local limits in 2D and 3D (Cold): for all four models, after removing the oscillator cutoff at each fixed box, along every proper joint filter with L → ∞ (even d) and β → ∞ at arbitrary relative rates, a common convergent refinement exists for all off-site physical pair correlations, stresses, and real-time current commutators; in every locally convergent pair limit and for every orbital pair (a, b), the physical pair correlation ⟨d_{0a}† d_{zb}⟩ converges along the cofinite filter (as z escapes every finite subset of ℤⁿ) to a constant at least 0.006 e⁻⁴ʳ²; and in every locally convergent current/stress limit, for every distinct pair of axes i ≠ j, the damped imaginary-frequency transverse kernel K_j(p e_i, iη) converges absolutely for η > 0, satisfies 10⁻⁸ m J ≤ K_j(0, iη) ≤ K_j(p e_i, iη), has a static limit K_j^{st}(p) = lim_{η↓0} K_j(p e_i, iη) ≥ 10⁻⁸ m J for all p ∈ ℝ, and obeys lim_{p→0} K_j^{st}(p) = K_j^{st}(0) = lim_{η↓0} K_j(0, iη) ≥ 10⁻⁸ m J. (3) Uniform single-electron and spin gaps in every finite box (Gap): at zero external field on every allowed box of all four models, with T = max_i ∑_{e∋i} |t w_e| ≤ 1024 t and σ = 1/2 - 16 T ≥ 0.49, the grand-canonical ground energy y is attained by a normalized full-Fock-space spin singlet with vanishing Galerkin residual norm, while every sector of spin imbalance q = N_↑ - N_↓ lies at least σ |q| above y, every odd-electron state lies at least σ above y, and every even-electron state orthogonal to all spin singlets lies at least 2 σ above y. The target Mirror.mirror_lattice is proved in Lean 4.36.0 using only Lean's three standard axioms and is verified on Linux by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Superconducting Order and Superfluid Stiffness in Half-Filled Finite-Frequency Hubbard–Holstein Models",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained formal proof in Lean 4.36.0 establishing positive-temperature 3D superconducting pair condensation and superfluid stiffness, 2D and 3D joint zero-temperature pointwise physical pair ODLRO and equality of static transverse and optical stiffnesses, full-Fock-space heat semigroup and real-time unitary dynamics without oscillator truncation, and uniform single-electron and non-singlet spin gaps for four half-filled repulsive Hubbard–Holstein mirror-lattice models at finite phonon frequencies ω = 1024 and ω = 1. See docs/Proof.md and docs/Modules.md."
+    },
+    {
+      "title": "Studies of polaron motion: Part I. The molecular-crystal model",
+      "authors": [
+        {
+          "name": "T. Holstein"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1016/0003-4916(59)90002-8",
+      "location": "Annals of Physics 8, 325–342 (1959)",
+      "note": "Foundational lattice electron–phonon model with one local optical oscillator per site. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Kinetic Theory of Semiconductors with Low Mobility",
+      "authors": [
+        {
+          "name": "I. G. Lang"
+        },
+        {
+          "name": "Yu. A. Firsov"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "location": "Soviet Physics JETP 16, 1301–1312 (1963)",
+      "note": "Background reference for the charge-conditional oscillator displacement transformation. All displaced number-basis identities, orthogonality relations, and undressed pair overlaps are proved directly in Lean."
+    },
+    {
+      "title": "Concept of Off-Diagonal Long-Range Order and the Quantum Phases of Liquid He and of Superconductors",
+      "authors": [
+        {
+          "name": "C. N. Yang"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/RevModPhys.34.694",
+      "location": "Reviews of Modern Physics 34, 694–704 (1962)",
+      "note": "Foundational definition of off-diagonal long-range order for electronic pairs. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Phase transitions in quantum spin systems with isotropic and nonisotropic interactions",
+      "authors": [
+        {
+          "name": "Freeman J. Dyson"
+        },
+        {
+          "name": "Elliott H. Lieb"
+        },
+        {
+          "name": "Barry Simon"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01106729",
+      "location": "Journal of Statistical Physics 18, 335–383 (1978)",
+      "note": "Foundational reflection-positivity and infrared-bound method for quantum lattice systems. Here two-time fermionic reflection positivity and discrete time-average inequalities are proved directly in Lean."
+    },
+    {
+      "title": "Insulator, metal, or superconductor: The criteria",
+      "authors": [
+        {
+          "name": "Douglas J. Scalapino"
+        },
+        {
+          "name": "Steven R. White"
+        },
+        {
+          "name": "Shoucheng Zhang"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.47.7995",
+      "location": "Physical Review B 47, 7995–8007 (1993)",
+      "note": "Physical distinction between the static transverse superfluid weight and the optical Drude weight by order of limits. Here both imaginary-frequency limits are proved to exist and coincide in every zero-temperature local limit."
+    },
+    {
+      "title": "Long-Range Charge Order in the Extended Holstein–Hubbard Model",
+      "authors": [
+        {
+          "name": "Tadahiro Miyao"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s10955-016-1617-6",
+      "location": "Journal of Statistical Physics 165, 225–245 (2016); arXiv:1601.00765",
+      "note": "Rigorous charge-density-wave order in the half-filled extended Holstein–Hubbard model with nearest-neighbor repulsion, illustrating the charge-order instability overcome here without intersite density interactions."
+    },
+    {
+      "title": "Quasi-locality bounds for quantum lattice systems. I. Lieb-Robinson bounds, quasi-local maps, and spectral flow automorphisms",
+      "authors": [
+        {
+          "name": "Bruno Nachtergaele"
+        },
+        {
+          "name": "Robert Sims"
+        },
+        {
+          "name": "Amanda Young"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1063/1.5095769",
+      "location": "Journal of Mathematical Physics 60, 061101 (2019); arXiv:1810.02428",
+      "note": "Background context for interaction-picture locality bounds with unbounded on-site Hamiltonians. All real-time locality bounds used here are proved directly in Lean."
+    },
+    {
+      "title": "Strong Coupling Limit of the Holstein-Hubbard Model",
+      "authors": [
+        {
+          "name": "Zhaoyu Han"
+        },
+        {
+          "name": "Steven A. Kivelson"
+        },
+        {
+          "name": "Hong Yao"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.125.167001",
+      "location": "Physical Review Letters 125, 167001 (2020); arXiv:2006.16253",
+      "note": "Effective hard-core pair hopping versus repulsion analysis in the strong-coupling Hubbard–Holstein model. Here all effective-link comparisons, cutoff removals, and volume-independent bounds are proved microscopically in Lean."
+    },
+    {
+      "title": "Nambu-Goldstone Modes for Superconducting Lattice Fermions",
+      "authors": [
+        {
+          "name": "Tohru Koma"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.48550/arXiv.2201.13135",
+      "location": "arXiv:2201.13135v2 (2022)",
+      "note": "Rigorous superconducting long-range order in three or more dimensions using explicit nearest-neighbor pair-transfer interactions and a flux pattern. Here intersite coupling is purely single-electron hopping mediated by finite-frequency quantum oscillators."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/quantum-bkt-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Zenodo https://doi.org/10.5281/zenodo.25569339). Generic finite-dimensional matrix and trace-reflection utilities in Plaquette/{Pressure,ProductLimit,Shift,SymmetricPart,TraceBoard}.lean descend from QXY/ helpers there; all fermionic CAR, displaced-oscillator, Hubbard–Holstein, cutoff-removal, zero-temperature stiffness, and spin-gap developments are self-contained in this repository."
+    },
+    {
+      "id": "https://github.com/takkyu2/square-xxz-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization. The finite-dimensional Lie product limit in Plaquette/ProductLimit.lean descends (via quantum-bkt-lean) from XXZ/Gate.lean there."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.supr-con"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20",
+      "82B26",
+      "82D55"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, independent finite diagnostics, verification scripts, and documentation.",
+        "prompting_notes": "The author specified the finite-frequency Hubbard–Holstein mirror-lattice models, untruncated Fock-space observables, positive-temperature and zero-temperature order/stiffness targets, spin-gap targets, and verification constraints (zero sorryAx in proofs, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "The single comparison target Mirror.mirror_lattice in Solution.lean and its complete 569-module proof closure (Solution.lean, 432 Mirror/ modules, and 136 Plaquette/ modules) are proved, with no proof module importing Challenge.lean. Challenge.lean contains one intentional sorry slot on Mirror.mirror_lattice and never enters the solution dependency graph.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Mirror.mirror_lattice",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "All four examples are formulated in the grand-canonical ensemble at chemical potential μ = 0 with repulsive on-site Hubbard interaction U = 1, linear electron–phonon coupling g² = ω, and a common additive shift of 3/4 per site in the displaced number basis (verified in Atomic); Gibbs and FullLaw prove that the mean total charge vanishes at every finite cutoff and after cutoff removal (exact half filling). Spatial dimension is denoted n ∈ {2, 3} in Challenge.lean, and the even natural number d ≥ 2 parameterizes the periodic side length L = side d = 2(d + 1) = 4k + 2 (k ≥ 1). Multi-orbital unit cells (m = 3, 4, 32), intracell complete-graph hopping pₓ t √(γ/m), and intercell π-flux hopping sⱼ(x)(1 + ξ δ_{ab}) t / √m with 0 < ξ ≤ 10⁻¹⁶ and 0 < t ≤ 10⁻⁵⁰ are explicit hypotheses of the theorem. Peierls link phases A_i(x) are measured in pair units, so each single-electron hop carries phase exp(±i A_i(x)/2), confirmed by Normalization (first and second phase derivatives match the physical current and stress) and FullLaw (a uniform field s equals a single-seam twist of angle L s). Although part, correlation, localTime, localStress, curvature, static, undress, transfer, and backtrack use Lean/Mathlib's totalized limUnder, deriv, sInf, and tsum, every occurrence is backed by explicit Tendsto, ContDiff ℝ ⊤, HasSum, Summable, IntegrableOn, and HasDerivAt assertions inside Oscillators, Gibbs, Normalization, Dynamics, StaticLaw, FullLaw, Warm, and Cold; similarly, the real-doubled heat trace in Gibbs equals twice the complex trace and matches traceZ. Positive-temperature bounds (Warm) apply only to the two three-dimensional models; the condensate density bound holds for all even d ≥ 2, while the winding and transverse-profile stiffness bounds additionally assume β ≤ side d (satisfied eventually as L → ∞ at every fixed β > 0). In Cold, the oscillator cutoff K → ∞ is removed first on each fixed finite box and temperature, followed by arbitrary proper joint filters with D → ∞ (even D) and β → ∞ at arbitrary relative rates; PairLimit asks for convergence at all nonzero displacements z ≠ 0, and Tendsto u cofinite (𝓝 c) certifies uniform convergence along every escape to infinity in ℤⁿ. In StaticLaw, at every fixed η > 0 the spatial sum and time integral converge absolutely, and the ordered limit sends η ↓ 0 before transverse momentum p → 0, proving equality with the optical limit lim_{η↓0} K_j(0, iη) ≥ 10⁻⁸ m J. In Gap, the external field is zero on every finite periodic box; complex trial vectors are encoded as pairs of real vectors in finite sections of asymptotic unit norm, the ground energy is attained by a single normalized vector in the full countable Fock basis with vanishing Galerkin residual norm and finite-section singlet invariance, and SpinSpace tests even-electron trials orthogonal to all finite-section singlets. Explicit non-claims: no fixed-particle-number canonical ensemble theorem, no zero-temperature finite-box ground-state winding curvature bound, no positive-temperature 2D condensation, no finite-temperature hard spectral gap, no dynamical electromagnetic field, no sharpness claim for numerical thresholds (10⁻⁵⁰, 10⁻¹⁶, 10⁻³⁴, 10⁻⁸, etc.), and no claim for single-orbital lattices. Independent Python finite diagnostics in checks/ lie outside comparator.json."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified on an x86-64 Linux host via scripts/verify.sh (a single clean 4-worker build of Challenge, Solution, all 432 Mirror/ and 136 Plaquette/ modules, and a 4,774-declaration axiom audit, followed by dual-kernel comparison via scripts/compare.sh with both con-ron --jobs=2 --verified [62,532 accepted declarations] and Lean's default kernel; total wall time 380.75 s, exit status 0). Standalone packaging removed internal draft paper build artifacts, updated seventeen module-header/inline comments (with 100% byte-identical non-comment Lean code and exact physical line counts verified across all 571 Lean files), and added English documentation and Palomar v0.4 metadata. These checks constitute a local self-assessment rather than independent peer review or hosted Palomar certification. See docs/Verification.md for full records."
+  },
+  "alignment": {
+    "targets": [
+      "Mirror.mirror_lattice"
+    ]
+  }
+}

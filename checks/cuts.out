@@ -1,0 +1,11 @@
+seed none (exhaustive), lengths [6, 10, 14] sites 3 terms 48
+cuts d L 3 6 cells, directed interior links, cut links 1944 10368 1296
+cuts d L 3 10 cells, directed interior links, cut links 15000 84000 6000
+cuts d L 3 14 cells, directed interior links, cut links 57624 329280 16464
+cuts d L 2 6 cells, directed interior links, cut links 216 720 144
+cuts d L 2 10 cells, directed interior links, cut links 1000 3600 400
+cuts d L 2 14 cells, directed interior links, cut links 2744 10192 784
+occupation basis, link actions and spin orders 294912 147456
+omega 1024 C- 0.998046880266343 C+ 0.998050683806712 Delta 1.00000381098368 (each width < 1e-35 before rounding)
+omega 1 C- 0.0585098221739393 C+ 0.432332358381694 Delta 7.38905609893065 (each width < 1e-35 before rounding)
+PASS

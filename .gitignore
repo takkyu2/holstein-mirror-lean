@@ -1,0 +1,4 @@
+# Build caches and temporary exports on the Linux host only.
+/.lake/
+/scripts/__pycache__/
+/checks/__pycache__/
